@@ -4,6 +4,8 @@
 lettori di tag NFC e codici a barre. L'edizione per Windows funziona in locale sul PC, senza account né server;
 gratuita per uso privato, alle condizioni d'uso mostrate nell'installazione. Il codice non è pubblico.
 
+Presentazione e download: **[dijo-soft.github.io/filasync](https://dijo-soft.github.io/filasync/)**.
+
 Qui ci sono solo il programma compilato e l'elenco delle versioni che FilaSync legge per aggiornarsi da solo:
 
 - **Versioni**: nelle [release](https://github.com/DiJo-Soft/filasync-rilasci/releases), ognuna con
