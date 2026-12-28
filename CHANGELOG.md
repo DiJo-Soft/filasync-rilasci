@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata qui ha la sua voce. Le più recenti in cima.
 
+## 0.51.1 — 28/12/2026
+
+- Aggiornamenti: lo storico delle novità parte dalla versione installata su questo computer.
+- Correzioni minori.
+
 ## 0.51.0 — 28/12/2026
 
 - Prima versione pubblica dell'edizione per Windows: FilaSync in locale sul PC, con installazione, aggiornamenti
