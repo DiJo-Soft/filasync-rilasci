@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata qui ha la sua voce. Le più recenti in cima.
 
+## 0.53.0 — 29/12/2026
+
+- Aggiornamenti delle funzionalità.
+
 ## 0.51.1 — 28/12/2026
 
 - Aggiornamenti: lo storico delle novità parte dalla versione installata su questo computer.
