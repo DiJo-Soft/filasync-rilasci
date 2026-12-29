@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata qui ha la sua voce. Le più recenti in cima.
 
+## 0.53.1 — 29/12/2026
+
+- Correzioni minori.
+
 ## 0.53.0 — 29/12/2026
 
 - Aggiornamenti delle funzionalità.
