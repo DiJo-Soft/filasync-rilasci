@@ -1,6 +1,6 @@
 {
   "formato": "filasync-prove-1",
   "chiave": "filasync-rilasci-1",
-  "contenuto": "{\"numero\":2,\"prove\":[{\"versione\":\"0.53.0\",\"prova\":1,\"data\":\"2026-12-29\",\"definitiva\":true,\"file\":{\"windows\":{\"nome\":\"FilaSync-Setup-0.53.0-prova.exe\",\"dimensione\":26527297,\"impronta\":\"c56dc9eaef2cacfd965dacdf385043518f1a3b192d75ca251864e27c5482c9c3\"}}}],\"emesso\":\"2026-12-29T09:08:45+01:00\"}",
-  "firma": "F+ApOJp8jodxPYPYpg7pv3KgAZesU3qI5eofWmcLC7BQG5IhfN4HRzBE1K4xhJkvSdcA9R65lCbaYZcgSyR8Dg=="
+  "contenuto": "{\"numero\":3,\"prove\":[{\"versione\":\"0.53.1\",\"prova\":1,\"data\":\"2026-12-29\",\"definitiva\":false,\"file\":{\"windows\":{\"nome\":\"FilaSync-Setup-0.53.1-prova.exe\",\"dimensione\":26523694,\"impronta\":\"ff8690ec6f211da69a4d2e5602a0a0d25be0555de8022ca1f9c972816db674f8\"}}},{\"versione\":\"0.53.0\",\"prova\":1,\"data\":\"2026-12-29\",\"definitiva\":true,\"file\":{\"windows\":{\"nome\":\"FilaSync-Setup-0.53.0-prova.exe\",\"dimensione\":26527297,\"impronta\":\"c56dc9eaef2cacfd965dacdf385043518f1a3b192d75ca251864e27c5482c9c3\"}}}],\"emesso\":\"2026-12-29T09:43:22+01:00\"}",
+  "firma": "k9imj/Msux3ycct3BhGtmppqdMTi9I0KktHBJE+ZSbjtWvM29HIQSW+56Hpn0XOB5p0d0my2qCbvKaokT9ybBQ=="
 }
