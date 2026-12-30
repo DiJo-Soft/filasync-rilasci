@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata qui ha la sua voce. Le più recenti in cima.
 
+## 0.54.0 — 30/12/2026
+
+- Plugin Debug: registra anche stampanti di altre marche (Klipper, Prusa, Elegoo, Creality, FlashForge, OctoPrint, Duet) e cerca le porte aperte di una stampante sconosciuta; con il tuo consenso puoi mandare i dati a DiJo-Soft per aiutarci a supportarla.
+- Informazioni: sito e indirizzi email di DiJo-Soft.
+- Aggiornamenti delle funzionalità e correzioni minori.
+
 ## 0.53.1 — 29/12/2026
 
 - Correzioni minori.
