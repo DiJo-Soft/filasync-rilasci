@@ -1,7 +1,7 @@
 # FilaSync – versioni da scaricare
 
 **FilaSync** è il gestionale dei filamenti per stampa 3D di DiJo-Soft: magazzino delle bobine, consumi, stampanti e
-lettori di tag NFC e codici a barre. L'edizione per Windows funziona in locale sul PC, senza account né server;
+lettori di tag NFC e codici a barre, bilance Bluetooth. L'edizione per Windows funziona in locale sul PC, senza account né server;
 gratuita per uso privato, alle condizioni d'uso mostrate nell'installazione. Il codice non è pubblico.
 
 Presentazione e download: **[dijo-soft.it/filasync](https://dijo-soft.it/filasync/)**.
