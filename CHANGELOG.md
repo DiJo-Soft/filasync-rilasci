@@ -2,6 +2,14 @@
 
 Ogni versione pubblicata qui ha la sua voce. Le più recenti in cima.
 
+## 0.56.0 — 01/01/2027
+
+- Date da scrivere a mano: nella data d'acquisto e nei periodi dei Report scrivi la data come gg/mm/aaaa (vanno bene anche forme brevi come 1.6.26, e 5/6 per quest'anno); accanto c'è l'icona del calendario. Una data sbagliata viene segnalata e non si salva. Anche l'ora dei backup si scrive a mano.
+- Produttori: per le marche più comuni (Bambu Lab, Sunlu, eSun, Eryone, Professional LAB, Smart print, Ziro) la tara della bobina vuota è già proposta.
+- Windows: appena fai doppio clic sull'icona compare al centro dello schermo una finestrella con la grafica di FilaSync e «Avvio in corso…»; la finestra di FilaSync si apre quando è pronta.
+- Windows: FilaSync si apre una volta sola, nella sua finestra: un nuovo clic sull'icona porta in primo piano quella aperta e dal browser non si apre più.
+- Aggiornamenti delle funzionalità e miglioramenti della sicurezza.
+
 ## 0.55.0 — 31/12/2026
 
 - Nuovo plugin «Bilancia Bluetooth»: dalla pagina del telefono come lettore (Chrome su Android) colleghi una bilancia da cucina Bluetooth e il peso compare accanto al peso lordo nella scheda della bobina e nello Scanner; con il peso fermo premi «Usa». Riconosciuta la Techmade TM-KT630LB.
